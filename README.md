@@ -19,3 +19,4 @@ Static mobile-friendly prototype with two separate pages:
 - Anyone with a QR link can view the relevant general information.
 - This is a static prototype; it does not authenticate users or store applicant data.
 - The page text is not a substitute for an official consular notice.
+Website deployment test
