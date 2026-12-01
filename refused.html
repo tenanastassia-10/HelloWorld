@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#96372f"><title>Visa application refused</title><link rel="stylesheet" href="assets/style.css"></head>
+<body class="refused">
+<header><div class="head"><div class="brand">VISA APPLICATION SERVICES</div><nav class="lang" aria-label="Language"><button class="active" data-lang="ru">РУ</button><button data-lang="kk">ҚАЗ</button><button data-lang="en">EN</button></nav></div></header>
+<main>
+<section class="hero"><div class="mark">×</div><h1 data-t="title">Your visa application has been refused</h1><p class="subtitle" data-t="subtitle">Вам отказано в выдаче визы</p><div class="pill">REFUSED · ОТКАЗ</div><div class="landscape"></div></section>
+<div class="notice" data-t="notice">Вам отказано в неиммиграционной визе по статье 214(b). Ниже доступен текст письма на трёх языках.</div>
+<section class="section"><h2 data-t="heading">Письмо об отказе</h2>
+<details open><summary data-t="enLabel">Refusal letter · English</summary><div class="detail letter" id="letterEn"></div></details>
+<details><summary data-t="ruLabel">Письмо об отказе · Русский</summary><div class="detail letter" id="letterRu"></div></details>
+<details><summary data-t="kkLabel">Бас тарту туралы хат · Қазақша</summary><div class="detail letter" id="letterKk"></div></details>
+</section><p class="footer" data-t="footer">Текст письма предоставлен для ознакомления. Официальное уведомление выдаётся консульством.</p>
+</main>
+<script>
+const texts={
+en:`Dear Applicant:
+
+This is to inform you that you have been found ineligible for a nonimmigrant visa under Section 214(b) of the U.S. Immigration and Nationality Act. A denial under Section 214(b) means that you were not able to demonstrate that your intended activities in the United States would be consistent with the classification of the nonimmigrant visa for which you applied.
+
+While nonimmigrant visa classifications each have their own unique requirements, one requirement shared by many of the nonimmigrant visa categories is for the applicant to demonstrate that he/she has a residence in a foreign country which he/she has no intention of abandoning. Applicants usually meet this requirement by demonstrating that they have strong ties overseas that indicate that they will return to a foreign country after a temporary visit to the United States. Such ties include professional, work, school, family, or social links to a foreign country. You have not demonstrated that you have the ties that will compel you to return to your home country after your travel to the United States.
+
+Today’s decision cannot be appealed. However, you may reapply at any time. If you decide to reapply, you must submit a new application form and photo, pay the visa application fee again, and make a new appointment to be interviewed by a consular officer. If you choose to reapply, you should be prepared to provide information that was not presented in your original application, or to demonstrate that your circumstances have changed since that application.
+
+Sincerely,
+Consular Officer`,
+ru:`Уважаемый заявитель:
+
+Сообщаем, что на основании раздела 214(b) Закона США об иммиграции и гражданстве (INA) Вы признаны неквалифицированным(ной) для получения неиммиграционной визы. Отказ по статье 214(b) означает, что Вы не смогли представить убедительные доказательства того, что Ваша деятельность в США будет соответствовать той, что допустима под категорией неиммиграционной визы, за которой Вы обратились.
+
+Несмотря на то, что у каждой визовой категории свои уникальные требования, многие неиммиграционные визы имеют одно общее требование, которое возлагает на заявителя ответственность представить убедительные доказательства того, что у него/нее есть постоянное место жительства за пределами США, от которого он/она не намеревается отказываться. Заявители обычно удовлетворяют данное требование путем доказательства того, что у них есть крепкие связи за пределами США, которые показывают, что они вернутся в свою страну после временного визита в Соединенные Штаты. Данные связи включают в себя профессиональные, рабочие, образовательные, семейные и социальные отношения за пределами США. Вы не доказали, что у Вас есть связи, которые побудят Вас вернуться в Вашу страну по окончании поездки в Соединенные Штаты.
+
+Сегодняшнее решение не может быть опротестовано. Однако Вы можете заново подавать заявление на визу в любое время. Если Вы примете решение снова обратиться за визой, Вы должны будете заполнить новое визовое заявление с новой фотографией, снова оплатить консульский сбор и назначить интервью с консульским офицером. Вы также должны будете предоставить ту информацию, которую не предоставили сегодня или доказать, что Ваши обстоятельства изменились с момента последнего обращения за визой.
+
+С уважением,
+Консульский офицер`,
+kk:`Құрметті өтініш беруші:
+
+АҚШ иммиграциялық және азаматтық туралы заңының 214(b) тармағы негізінде, сіздің иммиграциялық емес визаны алуға біліксіз болып табылғаныңызды мәлім етеміз. Аталған заңның тармағы бойынша, сізге визаның берілмеген себебі мынадай: АҚШ-та айналысатын іс-әрекетіңіздің алуға үміттенген визаңызға сәйкес емес және сендіре білетін мәліметтердің болмауына байланысты.
+
+Әрбір визаның бірегей талаптары болғанымен, көптеген иммиграциялық емес визалардың ортақ талабы бар: өтініш беруші АҚШ-тан тыс жерде тұрақты тұратын жері бар екенін және одан бас тарту ниеті жоқ екенін дәлелдеуі керек. Өтініш берушілер әдетте АҚШ-тан тыс елмен берік байланыстары бар екенін және уақытша сапардан кейін өз еліне қайтатынын көрсетеді. Мұндай байланыстарға кәсіби, жұмыс, оқу, отбасылық және әлеуметтік байланыстар жатады. Сіз АҚШ-қа сапарыңыз аяқталған соң еліңізге қайтуға негіз болатын байланыстарыңыз бар екенін дәлелдей алмадыңыз.
+
+Бүгінгі шешімге шағым жасауға болмайды. Алайда сіз кез келген уақытта қайта өтініш бере аласыз. Қайта өтініш берсеңіз, жаңа өтініш нысанын және фотосуретті тапсырып, визалық алымды қайта төлеп, консулдық офицермен сұхбатқа жаңа жазылуыңыз керек. Сондай-ақ бастапқы өтініште ұсынылмаған ақпаратты немесе жағдайыңыздың өзгергенін растайтын мәліметтерді ұсынуға дайын болуыңыз керек.
+
+Ізгі ниетпен,
+Консулдық офицер`
+};
+const labels={ru:{title:"Вам отказано в выдаче визы",subtitle:"Your visa application has been refused",notice:"Вам отказано в неиммиграционной визе по статье 214(b). Ниже доступен текст письма на трёх языках.",heading:"Письмо об отказе",enLabel:"Refusal letter · English",ruLabel:"Письмо об отказе · Русский",kkLabel:"Бас тарту туралы хат · Қазақша",footer:"Текст письма предоставлен для ознакомления. Официальное уведомление выдаётся консульством."},kk:{title:"Виза беруден бас тартылды",subtitle:"Your visa application has been refused",notice:"Сізге 214(b) тармағы бойынша иммиграциялық емес виза беруден бас тартылды. Төменде хат үш тілде берілген.",heading:"Бас тарту туралы хат",enLabel:"Refusal letter · English",ruLabel:"Бас тарту туралы хат · Русский",kkLabel:"Бас тарту туралы хат · Қазақша",footer:"Хат мәтіні танысу үшін берілген. Ресми хабарламаны консулдық береді."},en:{title:"Your visa application has been refused",subtitle:"Вам отказано в выдаче визы",notice:"Your nonimmigrant visa application was refused under Section 214(b). The letter is available below in three languages.",heading:"Refusal letter",enLabel:"Refusal letter · English",ruLabel:"Refusal letter · Russian",kkLabel:"Refusal letter · Kazakh",footer:"This text is provided for reference. The official notice is issued by the consulate."}};
+function lang(l){document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=labels[l][e.dataset.t]);document.querySelectorAll('[data-lang]').forEach(b=>b.classList.toggle('active',b.dataset.lang===l))}
+document.getElementById('letterEn').textContent=texts.en;document.getElementById('letterRu').textContent=texts.ru;document.getElementById('letterKk').textContent=texts.kk;
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>lang(b.dataset.lang)));lang('ru');
+</script></body></html>
